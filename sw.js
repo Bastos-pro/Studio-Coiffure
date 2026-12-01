@@ -1,5 +1,5 @@
-// Studio Coiffure - version 01/12/2026 08:10
-const SHELL_CACHE='sc-shell-01/12/2026 08:10', CDN_CACHE='sc-cdn-v1';
+// Studio Coiffure - version 01/12/2026 08:28
+const SHELL_CACHE='sc-shell-01/12/2026 08:28', CDN_CACHE='sc-cdn-v1';
 const SHELL=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(SHELL_CACHE).then(c=>c.addAll(SHELL)));self.skipWaiting();});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==SHELL_CACHE&&k!==CDN_CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
