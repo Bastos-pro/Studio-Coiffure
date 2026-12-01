@@ -1,0 +1,10 @@
+Copyright (c) 2026 Bastos-pro. Tous droits réservés.
+
+Ce dépôt contient la version publiée (chiffrée) de l'application Studio Coiffure.
+Aucune licence n'est accordée : toute copie, modification, redistribution ou
+utilisation, en tout ou partie, est interdite sans l'autorisation écrite préalable
+du titulaire des droits.
+
+Composants tiers chargés par l'application et soumis à leurs propres licences :
+MediaPipe Tasks Vision (Google, Apache 2.0), polices Google Fonts (SIL Open Font License),
+qrcode-generator (Kazuhiko Arase, MIT).
